@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://ancamansiber/adetiosopian.my.id/sitemap.xml
